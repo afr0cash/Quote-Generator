@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Quote Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header" role="banner">
+        <h1 class="title">Sage's Random Quote Generator</h1>
+      </header>
+      <section class="card" aria-live="polite">
+        <div class="quote">
+          <svg class="quote-mark" width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M9 11H5c0-4 2-6 4-8v3c-1 1-2 2-2 5h2v0zm10 0h-4c0-4 2-6 4-8v3c-1 1-2 2-2 5h2v0z" fill="currentColor"/>
+          </svg>
+          <p id="quoteText">Loading quote…</p>
+        </div>
+        <div class="meta">
+          <span id="quoteAuthor">—</span>
+        </div>
+
+        <div class="actions">
+          <button id="newQuoteBtn" class="btn primary" aria-label="Get a new quote">New Quote</button>
+          <div class="spacer"></div>
+          <button id="copyBtn" class="btn" aria-label="Copy quote to clipboard">Copy</button>
+          <a id="tweetBtn" class="btn" href="#" target="_blank" rel="noopener" aria-label="Share on X (Twitter)">Share</a>
+        </div>
+      </section>
+
+      <footer class="attribution">
+        <span>Day 26 · Random Quote Generator</span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
